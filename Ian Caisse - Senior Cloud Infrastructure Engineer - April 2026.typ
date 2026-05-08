@@ -140,9 +140,11 @@ Senior Cloud Infrastructure Engineer with over 10 years of progressive IT experi
   "2013 - Present",
 )[
   - Two node hyperconverged cluster running Windows Server 2025 Datacenter.
-  - AD domain for authentication and identity management, with some services integrated via Entra ID.
-  - Running production workloads in a hybrid physical/virtual Kubernetes (K3s) cluster with Embedded ETCD.
-  - Core services include Rancher, Nginx, Cloudflare, KubeVIP, NetData, Grafana, and Loki.
-  - New machines are deployed via CI/CD from GitHub and managed via Ansible.
-  - Backups are managed via dedicated hardware appliance.
+  - Engineered and operate a high-availability, two-node hyperconverged Windows Server 2025 Datacenter cluster, serving as a robust platform for diverse workloads.
+  - Implemented a hybrid identity solution by integrating Active Directory with Entra ID for centralized authentication and access management.
+  - Manages a production-grade, hybrid physical/virtual Kubernetes (K3s) cluster utilizing embedded ETCD for high availability and state management.
+  - Deployed core services including Rancher (Kubernetes management), Nginx (ingress), Cloudflare (DNS/CDN), and an observability stack (NetData, Grafana, Loki).
+  - Established end-to-end CI/CD pipelines using GitHub Actions, leveraging Ansible for automated machine deployment, configuration management, and drift elimination.
+  - Developed a multi-step Packer pipeline for building custom, hardened VM images, and utilize Terraform for declarative provisioning of new virtual machines within the K3s cluster, adhering to Infrastructure as Code (IaC) principles.
+  - Ensured data resilience and business continuity through dedicated hardware appliance for comprehensive backup and disaster recovery.
 ]
