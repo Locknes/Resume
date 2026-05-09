@@ -98,7 +98,7 @@ Senior Cloud Infrastructure Engineer with over 10 years of progressive IT experi
   "Independent IT Consultant",
   "September 2014 - April 2020",
 )[
-  - Built, deployed, and maintained workstations, servers, and network appliances. Configured monitoring and alerting with RMM software to automate CVE patching and health tracking.
+  - Built, deployed, and maintained workstations, servers, and network appliances. Configured monitoring and alerting with RMM software to automate vulnerability patching and health tracking.
 ]
 
 #job-entry(

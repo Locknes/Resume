@@ -2,7 +2,7 @@ name: Compile Typst Resume
 
 on:
   push:
-    branches: [ "main" ]
+    branches: ['**'] # Trigger on pushes to any branch
     paths:
       - '**.typ' # Only run the action if a Typst file is modified
 
