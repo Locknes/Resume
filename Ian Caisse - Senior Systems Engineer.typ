@@ -30,7 +30,7 @@
 #align(center)[
   #text(size: 24pt, weight: "bold")[IAN CAISSE] \
   #v(0.2em)
-  #text(size: 12pt)[*Senior Cloud Infrastructure Engineer*] \
+  #text(size: 12pt)[*Senior Systems Engineer*] \
   #v(0.2em)
   #link("mailto:Ian.P.Caisse@gmail.com")[Ian.P.Caisse\@gmail.com] | #link("https://www.linkedin.com/in/icaisse/")[linkedin.com/in/icaisse] | Mobile: Available on Request
 ]
