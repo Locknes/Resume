@@ -32,23 +32,26 @@
   #v(0.2em)
   #text(size: 12pt)[*Senior Systems Engineer*] \
   #v(0.2em)
-  #link("mailto:Ian.P.Caisse@gmail.com")[Ian.P.Caisse\@gmail.com] | #link("https://www.linkedin.com/in/icaisse/")[linkedin.com/in/icaisse] | Mobile: Available on Request
+  #link("mailto:Ian.P.Caisse@gmail.com")[Ian.P.Caisse\@gmail.com] |
+  #link("https://www.linkedin.com/in/icaisse/")[linkedin.com/in/icaisse] | Mobile: Available on Request
 ]
 #v(1em)
 
 // --- Summary ---
 
 #section-header("Summary")
-Senior Systems Engineer with over 10 years of experience, specializing in Virtualization, Storage, Edge Compute, Azure, and Advanced Automation. Proven track record of engineering robust Virtualization clusters, automating legacy infrastructure, enterprise Landing Zones, migrating to modern HCI (VxRail), and deploying high-availability Kubernetes (K3s) edge clusters. Expert in establishing Zero Trust identity architectures and eliminating operational toil by implementing automation leveraging scripting and IAC tools and methodologies.
+Senior Systems Engineer with over 10 years of progressive IT experience, specializing in Windows Server administration, VMware virtualization, and cloud infrastructure. Engineered enterprise Azure Landing Zones, automated legacy infrastructure migrations to modern HCI environments, and implemented end-to-end CI/CD pipelines using Git. Eliminated operational toil through robust PowerShell automation and AI-driven workflows, significantly enhancing team productivity and system observability.
 
 // --- CORE COMPETENCIES ---
 
 #section-header("Core Competencies")
-- *Virtualization & Edge Compute:* Kubernetes (K3s), VMware (vSphere, vSAN, vRops), VxRail, Azure Local, HyperV, Storage Spaces Direct (S2D)
-- *Infrastructure as Code & Automation:* Terraform, Ansible, Bicep, PowerShell, Bash, Git, Azure DevOps
-- *Cloud & Identity:* Azure, AWS, Entra ID, Active Directory, Zero Trust Architecture
-- *Networking & Security:* WireGuard, Tailscale, VPCs/VPNs, RBAC, Dual-Stack IPv4/IPv6
-- *Clearance & OS:* Previously held U.S. Federal Public Trust; Red Hat, Ubuntu, Arch Linux, Windows Server (2016/2022/2025)
+- *Windows & Virtualization:* Windows Server (2016/2022/2025), VMware (vSphere, vSAN, vROps), VxRail, Hyper-V, Storage Spaces Direct (S2D)
+- *Cloud Infrastructure:* Azure (Virtual Desktop, Entra ID/Azure AD, ALZ), AWS (Multi-site Datacenter Operations)
+- *Automation & CI/CD:* PowerShell, Git, Terraform, Ansible, Bicep, Bash, Azure DevOps, GitHub Actions
+- *AI & Observability:* AI Inference (Ollama), Copilot, Gemini, Splunk, vROps, Predictive Maintenance & Telemetry
+- *Service Management:* ITIL Framework
+- *Networking & Security:* Zero Trust Architecture, RBAC, WireGuard, VPCs/VPNs
+- *Clearance & OS:* Previously held U.S. Federal Public Trust; Red Hat, Ubuntu, Arch Linux
 #v(1em)
 
 // --- PROFESSIONAL EXPERIENCE ---
@@ -59,11 +62,12 @@ Senior Systems Engineer with over 10 years of experience, specializing in Virtua
   "Senior Systems Engineer",
   "September 2022 - April 2026",
 )[
-  - Architected and led the migration and lifecycle management of legacy platforms to a hyper-converged VxRail environment, standardizing automated firmware upgrades that decreased quarterly maintenance windows by 40+ hours.
-  - Engineered fully automated infrastructure deployment and lifecycle patching pipelines utilizing Ansible, Bicep, and Red Hat Satellite. Replaced manual provisioning workflows, reducing end-to-end infrastructure delivery time from 40+ hours to under 30 minutes while enforcing 98% baseline compliance.
-  - Leveraged VMware Aria Operations (vROps) to architect proactive health and compliance dashboards across a hyper-converged VxRail environment. Automated the tracking of critical uptime KPIs, reducing time-to-resolution for hardware degradation by 60% and preventing unplanned service disruptions.
-  - Architected enterprise Azure Landing Zones (ALZ) and established Zero Trust boundaries using custom Role-Based Access Control (RBAC), Azure Privileged Identity Management (PIM), and Conditional Access. Converted standing permissions to Just-In-Time (JIT) access and automated quarterly role eligibility reviews, eliminating 40+ hours of manual compliance auditing quarterly.
-  - Developed custom PowerShell, Bash, and azcli tooling to automate Gold Image hardening and eliminate configuration drift across distributed hybrid cloud environments.
+  - Engineered fully automated CI/CD infrastructure deployment pipelines utilizing Ansible, Bicep, and Git version control, reducing end-to-end delivery time from 40+ hours to under 30 minutes while enforcing 98% baseline compliance.
+  - Developed and executed comprehensive PowerShell, Bash, and azcli scripting for infrastructure-as-code implementations, automating Gold Image hardening and eliminating configuration drift across hybrid Windows environments.
+  - Architected enterprise Azure infrastructure solutions and established Zero Trust boundaries using custom RBAC, Entra ID (Azure AD), and Conditional Access to strictly enforce security guidelines.
+  - Automated the tracking of critical uptime KPIs and applied system telemetry within VMware Aria Operations (vROps) to predict hardware degradation, reducing Mean Time to Resolution (MTTR) by 60%.
+  - Applied ITIL framework principles to streamline change management, reducing deployment friction while maintaining strict operational compliance and high service availability.
+  - Enhanced engineering productivity and operational efficiency by utilizing AI assistants (Gemini, Copilot) to accelerate infrastructure research, iterate on technical designs, and synthesize complex stakeholder communications into comprehensive technical documentation.
 ]
 
 #job-entry(
@@ -72,7 +76,7 @@ Senior Systems Engineer with over 10 years of experience, specializing in Virtua
   "May 2022 - September 2022",
 )[
   - Administered enterprise logging and observability infrastructure (Splunk, Cribl, Varonis) to meet strict federal TIC 3.0 cybersecurity and data-flow requirements across classified and unclassified networks.
-  - Assisted with endpoint security management, vulnerability remediation, and automated incident response workflows.
+  - Executed endpoint security management, vulnerability remediation, and automated incident response workflows.
 ]
 
 #job-entry(
@@ -80,8 +84,8 @@ Senior Systems Engineer with over 10 years of experience, specializing in Virtua
   "VMware/VDI Administrator",
   "March 2020 - May 2022",
 )[
-  - Monitored infrastructure alerts using Splunk and drove process optimization for VM provisioning and cluster monitoring.
-  - Deployed and supported secure edge-to-cloud access via Azure Virtual Desktop and Citrix environments.
+  - Implemented and monitored infrastructure alerts utilizing Splunk to achieve optimum performance levels and automate provisioning workflows within enterprise VMware clusters.
+  - Deployed, scaled, and supported secure edge-to-cloud infrastructure on Azure Virtual Desktop, ensuring high availability and secure remote access.
 ]
 
 #job-entry(
@@ -89,8 +93,9 @@ Senior Systems Engineer with over 10 years of experience, specializing in Virtua
   "System Analyst",
   "October 2019 - March 2020",
 )[
-  - Provided Tier 2/3 technical escalation support for roughly 4,500 enterprise users, managing identity and access via Active Directory and secure VPN tunneling.
-  - Managed ticket queue and supported management via weekly automated KPI reporting.
+  - Provided Tier 2/3 technical escalation support for approximately 4,500 enterprise users, managing identity and access via Active Directory and secure VPN tunneling.
+  - Engineered automated weekly KPI reporting to provide leadership with actionable service-desk analytics.
+  - Utilized ITIL best practices for incident, problem, and change management to maintain high service availability and improve resolution times.
 ]
 
 #job-entry(
@@ -98,7 +103,8 @@ Senior Systems Engineer with over 10 years of experience, specializing in Virtua
   "Independent IT Consultant",
   "September 2014 - April 2020",
 )[
-  - Built, deployed, and maintained workstations, servers, and network appliances. Configured monitoring and alerting with RMM software to automate vulnerability patching and health tracking.
+  - Built, deployed, and maintained workstations, servers, and network appliances.
+  - Configured monitoring and alerting with RMM software to automate vulnerability patching and health tracking.
 ]
 
 #job-entry(
@@ -106,8 +112,8 @@ Senior Systems Engineer with over 10 years of experience, specializing in Virtua
   "Datacenter Technician",
   "May 2019 - October 2019",
 )[
-  - Executed complex, large-scale hardware lifecycles and bare-metal provisioning for Intel and AMD servers across multi-site AWS datacenter environments.
-  - Streamlined hardware troubleshooting and ticketing workflows, consistently operating 15% below targeted Mean Time to Resolution (MTTR) by acting on critical system alerts.
+  - Executed large-scale hardware lifecycles, bare-metal provisioning, and physical infrastructure scaling operations across multi-site AWS datacenter environments.
+  - Streamlined hardware troubleshooting workflows and improved Serviceability (RAS) metrics, consistently operating 15% below targeted Mean Time to Resolution (MTTR) by proactively acting on critical system alerts.
 ]
 
 // --- EDUCATION & CERTIFICATIONS ---
@@ -131,13 +137,13 @@ Senior Systems Engineer with over 10 years of experience, specializing in Virtua
 #section-header("Technical Projects")
 
 #project-entry(
-  "Hyperconverged Edge & Kubernetes (K3s) Automation",
+  "Hyperconverged Edge, CI/CD & AI Automation",
   "2013 - Present",
 )[
-  - Engineered a high-availability, two-node hyperconverged Windows Server 2025 Datacenter cluster utilizing Storage Spaces Direct (S2D) to simulate highly resilient edge storage environments.
+  - Hosted local AI inference endpoints (Ollama) utilizing an NVIDIA RTX 3090 and deployed Model Context Protocol (MCP) servers to drive AI-assisted productivity, increase observability, and automate log analysis.
+  - Established end-to-end CI/CD pipelines via GitHub Actions and Ansible for automated machine deployment, ensuring stringent version control and configuration management.
+  - Leveraged Gemini for rapid infrastructure research, Retrieval-Augmented Generation (RAG) against a knowledge base of existing infrastructure, and accelerated development of custom tools and Kubernetes manifests.
+  - Engineered a high-availability, two-node hyperconverged Windows Server 2025 Datacenter cluster utilizing Storage Spaces Direct (S2D) on AMD EPYC 7302P hardware to simulate highly resilient edge storage environments.
   - Deployed a production-grade, hybrid physical/virtual Kubernetes (K3s) edge cluster utilizing embedded ETCD for state management and high availability.
   - Architected declarative Infrastructure-as-Code (IaC) pipelines utilizing Terraform and Packer to build hardened VM images and provision resources, reducing node deployment time to under 10 minutes.
-  - Designed secure mesh networking and remote access topologies utilizing WireGuard and Tailscale, with active development on Gluetun containerization and dual-stack IPv4/IPv6 capabilities for K3s.
-  - Hosted local AI inference endpoints (Ollama) and deployed Model Context Protocol (MCP) servers to increase observability, telemetry, and integration across local infrastructure.
-  - Established end-to-end CI/CD pipelines via GitHub Actions and Ansible for automated machine deployment, configuration management, and core service ingress (Rancher, Nginx, Cloudflare).
 ]
