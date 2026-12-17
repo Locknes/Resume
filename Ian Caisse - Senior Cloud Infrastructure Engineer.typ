@@ -46,13 +46,25 @@ Senior Cloud Infrastructure Engineer with over 10 years of progressive IT experi
 #section-header("Core Competencies")
 - *Cloud & Identity:* Azure, AWS, Entra ID, Active Directory, Zero Trust Architecture
 - *Virtualization & Edge Compute:* Kubernetes (K3s), VMware (vSphere, vSAN, vRops), VxRail, Azure Local, HyperV, Storage Spaces Direct (S2D)
-- *Infrastructure as Code & Automation:* Terraform, Ansible, Bicep, PowerShell, Bash, Git, Azure DevOps
+- *Infrastructure as Code & Automation:* Terraform, Packer, Ansible, Bicep, GitLab CI, Jenkins, Artifactory, Docker, PowerShell, Bash, Git, Azure DevOps
 - *Networking & Security:* WireGuard, Tailscale, VPCs/VPNs, RBAC, Dual-Stack IPv4/IPv6
 - *Clearance & OS:* Previously held U.S. Federal Public Trust; Red Hat, Ubuntu, Arch Linux, Windows Server (2016/2022/2025)
 #v(1em)
 
 // --- PROFESSIONAL EXPERIENCE ---
 #section-header("Professional Experience")
+
+#job-entry(
+  "FINRA",
+  "Lead Platform Engineer, Windows (Contract)",
+  "May 2026 - Present",
+)[
+  - Refactored and maintained multicloud (AWS and Azure) Windows image and AMI pipelines utilizing Packer, Jenkins, Docker, PowerShell, and Artifactory. Decomposed a brittle monolithic build stage into a modular loader architecture, improving pipeline resilience and artifact provenance.
+  - Automated immutable replacement of enterprise Power BI On-Premises Data Gateways via Jenkins, eliminating pipeline brittleness and cross-restore collision risks. Reduced gateway rotation from 16 hours of active manual work to a 4.5-hour unattended run gated only by post-validation cleanup.
+  - Spearheaded the migration of legacy Jenkins and Groovy image and gateway pipelines to modular, multi-trigger GitLab CI workflows on minimal containerized PowerShell runners.
+  - Supported and maintained hardened VMware vCenter infrastructure under strict regulatory compliance, automating baseline security audits and drift remediation.
+  - Built reusable PowerShell, Groovy, and Shell modules to standardize self-service platform workflows across engineering teams.
+]
 
 #job-entry(
   "Public Company Accounting and Oversight Board",

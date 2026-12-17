@@ -47,7 +47,7 @@ Senior Systems Engineer with over 10 years of progressive IT experience, special
 #section-header("Core Competencies")
 - *Windows & Virtualization:* Windows Server (2016/2022/2025), VMware (vSphere, vSAN, vROps), VxRail, Hyper-V, Storage Spaces Direct (S2D)
 - *Cloud Infrastructure:* Azure (Virtual Desktop, Entra ID/Azure AD, ALZ), AWS (Multi-site Datacenter Operations)
-- *Automation & CI/CD:* PowerShell, Git, Terraform, Ansible, Bicep, Bash, Azure DevOps, GitHub Actions
+- *Automation & CI/CD:* PowerShell, GitLab CI, Jenkins, Packer, Artifactory, Docker, Git, Terraform, Ansible, Bicep, Bash, Azure DevOps, GitHub Actions
 - *AI & Observability:* AI Inference (Ollama), Copilot, Gemini, Splunk, vROps, Predictive Maintenance & Telemetry
 - *Service Management:* ITIL Framework
 - *Networking & Security:* Zero Trust Architecture, RBAC, WireGuard, VPCs/VPNs
@@ -56,6 +56,18 @@ Senior Systems Engineer with over 10 years of progressive IT experience, special
 
 // --- PROFESSIONAL EXPERIENCE ---
 #section-header("Professional Experience")
+
+#job-entry(
+  "FINRA",
+  "Lead Platform Engineer, Windows (Contract)",
+  "May 2026 - Present",
+)[
+  - Refactored and maintained multicloud (AWS and Azure) Windows image and AMI pipelines utilizing Packer, Jenkins, Docker, PowerShell, and Artifactory. Decomposed a brittle monolithic build stage into a modular loader architecture, improving pipeline resilience and artifact provenance.
+  - Automated immutable replacement of enterprise Power BI On-Premises Data Gateways via Jenkins, eliminating pipeline brittleness and cross-restore collision risks. Reduced gateway rotation from 16 hours of active manual work to a 4.5-hour unattended run gated only by post-validation cleanup.
+  - Spearheaded the migration of legacy Jenkins and Groovy image and gateway pipelines to modular, multi-trigger GitLab CI workflows on minimal containerized PowerShell runners.
+  - Supported and maintained hardened VMware vCenter infrastructure under strict regulatory compliance, automating baseline security audits and drift remediation.
+  - Built reusable PowerShell, Groovy, and Shell modules to standardize self-service platform workflows across engineering teams.
+]
 
 #job-entry(
   "Public Company Accounting and Oversight Board",
